@@ -80,7 +80,8 @@ def load_poses_from_db() -> list[dict]:
             cursor.execute(
                 "SELECT id, name_ru, name_sanskrit, name_en, category, "
                 "difficulty, focus_areas, contraindications, description, "
-                "image_url, audio_url, hold_time_sec, full_cycle_sec "
+                "image_url, audio_url, hold_time_sec, full_cycle_sec, "
+                "is_asymmetric, body_position "
                 "FROM poses "
                 "WHERE image_url IS NOT NULL AND image_url != '' "
                 "ORDER BY id"
